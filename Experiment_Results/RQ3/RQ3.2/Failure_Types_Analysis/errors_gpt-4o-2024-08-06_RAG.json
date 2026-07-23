@@ -1,0 +1,13 @@
+{
+    "SyntaxError": 140,
+    "TypeError": 78,
+    "NameError": 394,
+    "AssertionError": 81,
+    "FileNotFoundError": 5,
+    "KeyError": 5,
+    "IndexError": 5,
+    "UnboundLocalError": 126,
+    "IndentationError": 5,
+    "AttributeError": 18,
+    "ResponseError": 15
+}

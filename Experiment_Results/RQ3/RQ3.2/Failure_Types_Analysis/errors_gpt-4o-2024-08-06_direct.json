@@ -1,0 +1,13 @@
+{
+    "NameError": 357,
+    "TypeError": 121,
+    "SyntaxError": 139,
+    "AttributeError": 26,
+    "AssertionError": 112,
+    "RuntimeError": 5,
+    "KeyError": 5,
+    "IndentationError": 11,
+    "UnboundLocalError": 112,
+    "ValueError": 14,
+    "TimeoutError": 1
+}

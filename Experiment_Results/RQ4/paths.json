@@ -1,0 +1,78 @@
+{
+    "py_backwards": {
+        "src_path": "py_backwards/",
+        "test_path": "tests/"
+    },
+    "apimd": {
+        "src_path": "apimd/",
+        "test_path": "test/"
+    },
+    "pysnooper": {
+        "src_path": "pysnooper/",
+        "test_path": "tests/"
+    },
+    "pytutils": {
+        "src_path": "pytutils/",
+        "test_path": "tests/"
+    },
+    "cookiecutter": {
+        "src_path": "cookiecutter/",
+        "test_path": "tests/"
+    },
+    "flutils": {
+        "src_path": "flutils/",
+        "test_path": "tests/"
+    },
+    "ansible": {
+        "src_path": "lib/ansible",
+        "test_path": "test/lib/ansible_test/_data/"
+    },
+    "tornado": {
+        "src_path": "tornado/",
+        "test_path": "tornado/test/"
+    },
+    "dataclasses_json": {
+        "src_path": "dataclasses_json/",
+        "test_path": "tests/"
+    },
+    "pymonet": {
+        "src_path": "pymonet/",
+        "test_path": "tests/"
+    },
+    "thonny": {
+        "src_path": "thonny/",
+        "test_path": "thonny/test/"
+    },
+    "typesystem": {
+        "src_path": "typesystem/",
+        "test_path": "tests/"
+    },
+    "tqdm": {
+        "src_path": "tqdm/",
+        "test_path": "tests/"
+    },
+    "blib2to3": {
+        "src_path": "src/blib2to3",
+        "test_path": "tests/"
+    },
+    "pypara": {
+        "src_path": "pypara/",
+        "test_path": "tests/"
+    },
+    "httpie": {
+        "src_path": "httpie/",
+        "test_path": "tests/"
+    },
+    "flutes": {
+        "src_path": "flutes/",
+        "test_path": "tests/"
+    },
+    "string_utils": {
+        "src_path": "string_utils/",
+        "test_path": "tests/"
+    },
+    "docstring_parser": {
+        "src_path": "docstring_parser/",
+        "test_path": "docstring_parser/tests/"
+    }
+}

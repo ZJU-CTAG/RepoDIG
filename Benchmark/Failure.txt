@@ -1,0 +1,93 @@
+litdata,litdata.streaming.dataloader.StreamingDataLoader.load_state_dict,tests/streaming/test_dataset.py::test_resumable_dataset_two_workers%Instance of class cannot be moved.
+litdata,litdata.streaming.dataloader.StreamingDataLoader.load_state_dict,tests/streaming/test_combined.py::test_combined_dataset_with_dataloader_2_epochs%Instance of class cannot be moved.
+camp_zipnerf,math.safe_log1p,tests/math_test.py::MathTest::test_safe_log1p_out_of_bounds%Function as an argument instead of an invocation.
+microagents,agent_lifecycle.AgentLifecycle._generate_llm_prompt,tests/test_agent_lifecycle.py::TestAgentLifecycle::test_generate_llm_prompt_returns_prompt%Instance of class cannot be moved.
+litdata,litdata.streaming.client.S3Client.client,tests/streaming/test_client.py::test_s3_client_without_cloud_space_id%The method is defined with an @property.
+litdata,litdata.streaming.client.S3Client.client,tests/streaming/test_client.py::test_s3_client_with_cloud_space_id%The method is defined with an @property.
+litdata,litdata.processing.utilities.optimize_dns_context,tests/processing/test_utilities.py::test_optimize_dns_context%There is no assertion for targeted function.
+Test-Agent,chat.utils.run_cmd,tests/test_cli.py::test_single_gpu%There is no assertion for targeted function.
+Test-Agent,chat.utils.run_cmd,tests/test_cli.py::test_multi_gpu%There is no assertion for targeted function.
+Test-Agent,chat.utils.run_cmd,tests/test_cli.py::test_8bit%There is no assertion for targeted function.
+Test-Agent,chat.utils.run_cmd,tests/test_cli.py::test_hf_api%There is no assertion for targeted function.
+litdata,litdata.streaming.serializers.VideoSerializer.deserialize,tests/streaming/test_serializer.py::test_wav_deserialization%The original test cannot execute successfully.
+litdata,litdata.streaming.dataset.StreamingDataset.state_dict,tests/streaming/test_dataset.py::test_dataset_valid_state%Instance of class cannot be moved.
+camp_zipnerf,math.safe_sqrt,tests/math_test.py::MathTest::test_safe_sqrt_finite%Function as an argument instead of an invocation.
+UniRef,detectron2.export.flatten.flatten_to_tuple,tests/test_export_torchscript.py::TestTorchscriptUtils::test_flatten_instances_boxes%Instance of class cannot be moved.
+camp_zipnerf,math.minus_eps,tests/math_test.py::MathTest::test_minus_eps_grad%Function as an argument instead of an invocation.
+litdata,litdata.processing.data_processor._map_items_to_workers_weighted,tests/processing/test_data_processor.py::test_map_items_to_workers_weighted%The original test cannot execute successfully.
+camp_zipnerf,stepfun.weighted_percentile,tests/stepfun_test.py::StepFunTest::test_weighted_percentile%Instance of class cannot be moved.
+camp_zipnerf,stepfun.weighted_percentile,tests/stepfun_test.py::StepFunTest::test_weighted_percentile_vectorized%Instance of class cannot be moved.
+open-iris,iris.nodes.vectorization.contouring.filter_polygon_areas,tests/unit_tests/nodes/vectorization/test_contouring.py::test_eliminate_tiny_contours%Function as an argument instead of an invocation.
+microsearch,microsearch.engine.SearchEngine.search,tests/test_engine.py::test_search_engine%The assertion is affected by other functions.
+openlogprobs,openlogprobs.extract.topk_search,test/test_logprobs.py::test_topk_consistency%Input of the function cannot completely constructed rawly
+AutoRAG,autorag.deploy.extract_best_config,tests/autorag/test_deploy.py::test_extract_best_config%Test timeout
+deluder,deluder.interceptors.proxifier.interceptor.ProxifierMessageInterceptor.intercept,tests/interceptors/proxifier/test_proxifier_buffer_strategy.py::test_proxifier_interceptor_buffer_strategy%Instance of class cannot be moved.
+camp_zipnerf,math.safe_log1p,tests/math_test.py::MathTest::test_safe_log1p_correct%Function as an argument instead of an invocation.
+camp_zipnerf,math.safe_log1p,tests/math_test.py::MathTest::test_safe_log1p_output_and_gradient_are_finite%Function as an argument instead of an invocation.
+litdata,litdata.streaming.reader.BinaryReader.read,tests/streaming/test_writer.py::test_binary_writer_with_ints_and_chunk_bytes%Reliance cannot be completely moved
+litdata,litdata.streaming.reader.BinaryReader.read,tests/streaming/test_writer.py::test_binary_writer_with_jpeg_filepath_and_int%Duplicate sample
+camp_zipnerf,math.plus_eps,tests/math_test.py::MathTest::test_plus_eps_grad%Function as an argument instead of an invocation.
+tanuki_py,tanuki.bloom_filter.BloomFilter.load,tests/test_bloom_filter.py::test_bit_array_length%Instance of class cannot be moved.
+tanuki_py,tanuki.bloom_filter.BloomFilter.load,tests/test_bloom_filter.py::test_simple_test_case%Instance of class cannot be moved.
+litdata,litdata.streaming.resolver._resolve_dir,tests/streaming/test_resolver.py::test_src_resolver_datasets%Duplicate samples
+litdata,litdata.streaming.reader.BinaryReader.config,tests/streaming/test_reader.py::test_prepare_chunks_thread_eviction%Function as an argument instead of an invocation.
+searcharray,searcharray.postings.SearchArray.phrase_freq,test/test_phrase_matches.py::test_phrase_scattered_posns3%Duplicate samples
+searcharray,searcharray.postings.SearchArray.phrase_freq,test/test_phrase_matches.py::test_phrase_too_many_posns_with_truncate%Duplicate samples
+litdata,litdata.processing.functions.optimize,tests/processing/test_data_processor.py::test_load_torch_audio%The original test cannot execute successfully.
+litdata,litdata.processing.functions.optimize,tests/processing/test_data_processor.py::test_load_torch_audio_from_wav_file%The original test cannot execute successfully.
+litdata,litdata.streaming.writer.BinaryWriter.merge,tests/streaming/test_writer.py::test_binary_writer_with_ints_and_chunk_bytes%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.merge,tests/streaming/test_writer.py::test_binary_writer_with_ints_and_chunk_size%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.merge,tests/streaming/test_writer.py::test_binary_writer_with_jpeg_and_int%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.merge,tests/streaming/test_writer.py::test_binary_writer_with_jpeg_filepath_and_int%Instance of class cannot be moved.
+searcharray,searcharray.postings.SearchArray.index,test/test_tmdb.py::test_tokenize_tmdb%Reliance cannot be completely moved
+searcharray,searcharray.postings.SearchArray.index,test/test_tmdb.py::test_index_benchmark%Function as an argument instead of an invocation.
+searcharray,searcharray.postings.SearchArray.index,test/test_tmdb.py::test_index_benchmark_1k_random%Function as an argument instead of an invocation.
+litdata,litdata.streaming.serializers.NoHeaderTensorSerializer.serialize,tests/streaming/test_serializer.py::test_assert_no_header_tensor_serializer%Instance of class cannot be moved.
+camp_zipnerf,math.learning_rate_decay,tests/math_test.py::MathTest::test_learning_rate_decay%Function as an argument instead of an invocation.
+litdata,litdata.streaming.serializers.TensorSerializer.deserialize,tests/streaming/test_serializer.py::test_tensor_serializer%Instance of class cannot be moved.
+ollama-python,ollama._client.Client.create,tests/test_client.py::test_client_create_from_library%Duplicate samples
+deluder,deluder.interceptors.proxifier.interceptor.ProxifierMessageInterceptor.init,tests/interceptors/proxifier/test_proxifier_length_strategy.py::test_proxifier_interceptor_length_strategy%Instance of class cannot be moved.
+litdata,litdata.streaming.reader.BinaryReader._try_load_config,tests/streaming/test_reader.py::test_prepare_chunks_thread_eviction%Instance of class cannot be moved.
+microagents,memoize.SQLiteMemoization._compute_hash,tests/test_sqlite_memoization.py::TestSQLiteMemoization::test_caching_mechanism_stores_and_retrieves_data_correctly%Instance of class cannot be moved.
+camp_zipnerf,math.safe_log,tests/math_test.py::MathTest::test_safe_log_finite%Function as an argument instead of an invocation.
+microsearch,microsearch.engine.SearchEngine.bulk_index,tests/test_engine.py::test_search_engine%Instance of class cannot be moved.
+litdata,litdata.streaming.combined.CombinedStreamingDataset.load_state_dict,tests/streaming/test_combined.py::test_combined_dataset_state_dict%Instance of class cannot be moved.
+microagents,sqlite_agent_persistence.SQLiteAgentPersistence.save_agent,tests/test_sqlite_agent_persistance.py::TestSQLiteAgentPersistence::test_fetch_agent%Instance of class cannot be moved.
+microagents,sqlite_agent_persistence.SQLiteAgentPersistence.save_agent,tests/test_sqlite_agent_persistance.py::TestSQLiteAgentPersistence::test_load_all_purposes%Instance of class cannot be moved.
+microagents,agent_persistence_manager.AgentPersistenceManager.load_agent,tests/test_agent_persistance_manager.py::TestAgentPersistenceManager::test_load_agent_existing%Instance of class cannot be moved.
+litdata,litdata.processing.functions.LambdaDataTransformRecipe.prepare_item,tests/processing/test_data_processor.py::test_lambda_transform_recipe_class%Duplicate samples
+litdata,litdata.streaming.reader.PrepareChunksThread.download,tests/streaming/test_reader.py::test_prepare_chunks_thread_eviction%Instance of class cannot be moved.
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_negative_percentage%Duplicate sample
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_conditional_spec_less_than_clause_count%Duplicate
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_conditional_spec_greater_than_clause_count%Duplicate
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_complex_conditional_spec%Duplicate
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_invalid_spec_integer%Duplicate
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_invalid_spec_conditional%Duplicate
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_empty_spec%Duplicate
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_complex_conditional_spec_with_percentage%Duplicate
+AutoRAG,autorag.nodes.retrieval.hybrid_cc.cc_pure,tests/autorag/nodes/retrieval/test_hybrid_cc.py::test_cc_non_overlap%Test timeout
+stable-fast,sfast.jit.trace_helper.lazy_trace,tests/jit/test_trace_helper.py::test_lazy_trace_with_generator%Instance of class cannot be moved.
+skfolio,skfolio.utils.stats.rand_weights,tests/test_portfolio/test_multi_period_portfolio.py::test_portfolio_dominate%Duplicate
+microagents,agent_lifecycle.AgentLifecycle.create_prime_agent,tests/test_agent_lifecycle.py::TestAgentLifecycle::test_create_prime_agent_adds_agent%Instance of class cannot be moved.
+litdata,litdata.streaming.reader.PrepareChunksThread.delete,tests/streaming/test_reader.py::test_prepare_chunks_thread_eviction%Instance of class cannot be moved.
+UniRef,detectron2.data.detection_utils.annotations_to_instances,tests/data/test_detection_utils.py::TestTransformAnnotations::test_transform_empty_annotation%No assertion statements
+litdata,litdata.streaming.dataloader.StreamingDataLoader.state_dict,tests/streaming/test_combined.py::test_combined_dataset_with_dataloader_2_epochs%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.done,tests/streaming/test_writer.py::test_binary_writer_with_ints_and_chunk_bytes%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.done,tests/streaming/test_writer.py::test_binary_writer_with_ints_and_chunk_size%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.done,tests/streaming/test_writer.py::test_binary_writer_with_jpeg_and_int%Instance of class cannot be moved.
+litdata,litdata.streaming.writer.BinaryWriter.done,tests/streaming/test_writer.py::test_binary_writer_with_jpeg_filepath_and_int%Instance of class cannot be moved.
+UniRef,detectron2.modeling.box_regression.Box2BoxTransform.apply_deltas,tests/modeling/test_box2box_transform.py::TestBox2BoxTransform::test_apply_deltas_tracing%Function as an argument instead of an invocation.
+litdata,litdata.streaming.serializers.NumpySerializer.deserialize,tests/streaming/test_serializer.py::test_numpy_serializer%Instance of class cannot be moved.
+EasyVolcap,easyvolcap.utils.loss_utils.lossfun_distortion,tests/mipnerf360_tests.py::test_distortion_loss_against_interval_distortion%Duplicaye
+camp_zipnerf,coord.contract,tests/coord_test.py::CoordTest::test_contract3_isoscale%Function as an argument instead of an invocation.
+microagents,memoize.SQLiteMemoization._cache_result,tests/test_sqlite_memoization.py::TestSQLiteMemoization::test_caching_mechanism_stores_and_retrieves_data_correctly%Instance of class cannot be moved.
+tanuki_py,tanuki.bloom_filter.BloomFilter.add,tests/test_bloom_filter.py::test_bloom_filter_persistence%Instance of class cannot be moved.
+litdata,litdata.streaming.serializers.TensorSerializer.serialize,tests/streaming/test_serializer.py::test_tensor_serializer%Instance of class cannot be moved.
+camp_zipnerf,math.safe_exp,tests/math_test.py::MathTest::test_safe_exp_finite%Function as an argument instead of an invocation.
+skfolio,skfolio.utils.stats.cov_nearest,tests/test_utils/test_stats.py::test_corr_nearest_non_psd%Duplicate
+litdata,litdata.streaming.dataset.StreamingDataset.load_state_dict,tests/streaming/test_dataset.py::test_dataset_valid_state%Instance of class cannot be moved.
+scepter,scepter.scepter.modules.annotator.utils.AnnotatorProcessor.run,tests/tools/test_annotators.py::AnnotatorTest::test_annotator_processor%No assertion statements
+AutoRAG,autorag.utils.util.load_summary_file,tests/autorag/nodes/passagereranker/test_passage_reranker_run.py::test_run_passage_reranker_node%Reliance cannot be completely moved
+AutoRAG,autorag.utils.util.load_summary_file,tests/autorag/nodes/retrieval/test_run_retrieval_node.py::test_run_retrieval_node_only_hybrid%Reliance cannot be completely moved
+AutoRAG,autorag.utils.util.load_summary_file,tests/autorag/nodes/generator/test_run_generator_node.py::test_run_generator_node%Reliance cannot be completely moved
+AutoRAG,autorag.utils.util.load_summary_file,tests/autorag/nodes/queryexpansion/test_query_expansion_run.py::test_run_query_expansion_one_module%Reliance cannot be completely moved

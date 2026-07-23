@@ -1,0 +1,19 @@
+{
+    "NameError": 62,
+    "AttributeError": 21,
+    "SyntaxError": 302,
+    "TypeError": 16,
+    "FrozenInstanceError": 2,
+    "ValueError": 3,
+    "AssertionError": 41,
+    "UnicodeDecodeError": 1,
+    "UnboundLocalError": 24,
+    "RuntimeError": 1,
+    "IndentationError": 1,
+    "ImportError": 3,
+    "ModuleNotFoundError": 3,
+    "OperationalError": 1,
+    "OSError": 2,
+    "IndexError": 5,
+    "TimeoutError": 1
+}

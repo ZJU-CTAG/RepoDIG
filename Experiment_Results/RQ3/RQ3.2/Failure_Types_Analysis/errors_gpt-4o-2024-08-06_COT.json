@@ -1,0 +1,18 @@
+{
+    "NameError": 257,
+    "SyntaxError": 28,
+    "AttributeError": 24,
+    "AssertionError": 73,
+    "IndentationError": 7,
+    "TypeError": 149,
+    "ValueError": 11,
+    "RuntimeError": 2,
+    "IndexError": 7,
+    "TimeoutError": 4,
+    "UnboundLocalError": 92,
+    "OperationalError": 4,
+    "KeyError": 2,
+    "FileNotFoundError": 3,
+    "ConnectError": 1,
+    "ConnectionRefusedError": 1
+}

@@ -1,0 +1,19 @@
+{
+    "AttributeError": 26,
+    "NameError": 112,
+    "SyntaxError": 53,
+    "UnboundLocalError": 115,
+    "RuntimeError": 6,
+    "FileNotFoundError": 5,
+    "AssertionError": 106,
+    "IndentationError": 18,
+    "TypeError": 37,
+    "ModuleNotFoundError": 3,
+    "ValueError": 16,
+    "IndexError": 2,
+    "KeyError": 3,
+    "JSONDecodeError": 1,
+    "ResponseError": 1,
+    "OSError": 6,
+    "TimeoutError": 1
+}
