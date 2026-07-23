@@ -1,0 +1,66 @@
+For autorag.utils.util.load_summary_file
+Error:
+Could not import your code:
+
+Traceback (most recent call last):
+  File "AutoRAG/myenv/lib/python3.10/site-packages/crosshair/fnutil.py", line 263, in load_by_qualname
+    spec_exists = importlib.util.find_spec(cur_module_name) is not None
+  File "/lib/python3.10/importlib/util.py", line 94, in find_spec
+    parent = __import__(parent_name, fromlist=['__path__'])
+  File "AutoRAG/autorag/__init__.py", line 6, in <module>
+    from llama_index.embeddings.huggingface import HuggingFaceEmbedding
+  File "AutoRAG/myenv/lib/python3.10/site-packages/llama_index/embeddings/huggingface/__init__.py", line 1, in <module>
+    from llama_index.embeddings.huggingface.base import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/llama_index/embeddings/huggingface/base.py", line 31, in <module>
+    from sentence_transformers import SentenceTransformer
+  File "AutoRAG/myenv/lib/python3.10/site-packages/sentence_transformers/__init__.py", line 9, in <module>
+    from sentence_transformers.backend import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/sentence_transformers/backend.py", line 11, in <module>
+    from sentence_transformers.util import disable_datasets_caching, is_datasets_available
+  File "AutoRAG/myenv/lib/python3.10/site-packages/sentence_transformers/util.py", line 17, in <module>
+    import torch
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/__init__.py", line 2108, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/functional.py", line 7, in <module>
+    import torch.nn.functional as F
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 29, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 21, in <module>
+    import torch.utils.data.graph_settings
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/datapipes/_decorator.py", line 7, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/data/datapipes/datapipe.py", line 16, in <module>
+    dill = import_dill()
+  File "AutoRAG/myenv/lib/python3.10/site-packages/torch/utils/_import_utils.py", line 36, in import_dill
+    import dill
+  File "AutoRAG/myenv/lib/python3.10/site-packages/dill/__init__.py", line 33, in <module>
+    from .session import (
+  File "AutoRAG/myenv/lib/python3.10/site-packages/dill/session.py", line 36, in <module>
+    TEMPDIR = pathlib.PurePath(tempfile.gettempdir())
+  File "/lib/python3.10/tempfile.py", line 295, in gettempdir
+    return _os.fsdecode(_gettempdir())
+  File "/lib/python3.10/tempfile.py", line 288, in _gettempdir
+    tempdir = _get_default_tempdir()
+  File "/lib/python3.10/tempfile.py", line 199, in _get_default_tempdir
+    fd = _os.open(filename, _bin_openflags, 0o600)
+  File "AutoRAG/myenv/lib/python3.10/site-packages/crosshair/auditwall.py", line 165, in audithook
+    handler(event, args)
+  File "AutoRAG/myenv/lib/python3.10/site-packages/crosshair/auditwall.py", line 44, in check_open
+    raise SideEffectDetected(
+crosshair.auditwall.SideEffectDetected: We've blocked a file writing operation on "/tmp/ehlfvxqk". CrossHair should not be run on code with side effects

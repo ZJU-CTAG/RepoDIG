@@ -1,0 +1,17 @@
+{
+    "SyntaxError": 14,
+    "AssertionError": 36,
+    "NameError": 22,
+    "RuntimeError": 1,
+    "IndexError": 5,
+    "ModuleNotFoundError": 1,
+    "TimeoutError": 6,
+    "ValueError": 9,
+    "IndentationError": 5,
+    "TypeError": 9,
+    "UnboundLocalError": 33,
+    "AttributeError": 13,
+    "ResponseError": 4,
+    "OSError": 5,
+    "KeyError": 2
+}

@@ -1,0 +1,8 @@
+camp_zipnerf,grid_utils.trilerp,tests/grid_utils_test.py::GridUtilsTest::test_trilerp_invalid_datastructure,1
+camp_zipnerf,utils.dummy_rays,tests/utils_test.py::UtilsTest::test_dummy_rays,1
+camp_zipnerf,stepfun.weight_to_pdf,tests/stepfun_test.py::StepFunTest::test_weight_pdf_conversion_is_accurate,1
+microagents,memoize.SQLiteMemoization._compute_hash,tests/test_sqlite_memoization.py::TestSQLiteMemoization::test_hash_computation_returns_string,1
+skfolio,skfolio.datasets._base.get_data_home,tests/test_dataset/test_dataset.py::TestGetDataHome::test_create_directory,1
+skfolio,skfolio.datasets._base.clear_data_home,tests/test_dataset/test_dataset.py::TestClearDataHome::test_delete_content_default_path,1
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_integer_exceeding_clause_count,1
+searcharray,searcharray.solr.parse_min_should_match,test/test_solr.py::test_invalid_spec_percentage,1

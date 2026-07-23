@@ -1,0 +1,21 @@
+{
+    "AttributeError": 36,
+    "TypeError": 41,
+    "SyntaxError": 46,
+    "AssertionError": 85,
+    "NameError": 133,
+    "ModuleNotFoundError": 9,
+    "IndentationError": 40,
+    "IndexError": 8,
+    "RuntimeError": 14,
+    "ValueError": 13,
+    "FileNotFoundError": 4,
+    "UnboundLocalError": 81,
+    "KeyError": 1,
+    "ConnectionRefusedError": 6,
+    "ConnectError": 6,
+    "ResponseError": 3,
+    "RequestError": 1,
+    "OSError": 3,
+    "TimeoutError": 6
+}
